@@ -19,5 +19,6 @@
 }
 .hero-btn:hover,
 .hero-btn:focus {
-    color: #404BBF;
+    background-color: #404bbf;
+    cursor: pointer;
 }

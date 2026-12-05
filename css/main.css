@@ -7,15 +7,3 @@ font-family: "Raleway", sans-serif;*/
 @import './team.css';
 @import './portfolio.css';
 @import './footer.css';
-body{
-    font-family: "Roboto", sans-serif;
-    color: #434455;
-    background-color: #fff;
-}
-ul, ol{
-    list-style-type: none;
-}
-a{
-    text-decoration: none;
-}
-
